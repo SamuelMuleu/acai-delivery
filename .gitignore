@@ -23,3 +23,9 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+# Chaves SSH nunca vão para o repositório
+*.pem
+*.key
+id_*
+Aurora2!*
